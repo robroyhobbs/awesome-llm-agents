@@ -503,3 +503,13 @@ suggestion, feel free to open an issue or pull request. (Last updated: 2025-11-0
   - Adaptive agent search framework
   - Unified framework for six agent tasks
   - Tsinghua University research project
+
+- [AIGNE Framework](https://github.com/AIGNE-io/aigne-framework) - Framework an platform for building multi-agent systems
+
+  1,000+ stars · TypeScript · MIT
+
+  - TypeScript-first, model-agnostic design
+  - Composable multi-agent workflows with memory and context control
+  - Integrated decentralized identity (DID) and verifiable data flows
+  - Built-in runtime for web and local deployments
+  - Blocklet OS integration for modular tool hosting
